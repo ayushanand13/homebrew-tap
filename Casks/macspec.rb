@@ -1,6 +1,6 @@
 cask "macspec" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.3.0"
+  sha256 "b43f0a1a3331d897a74f54e75fd95e4da09bc31c94c84b8efd39d2e349593d00"
 
   url "https://macspec.kascaded.com/download/MacSpec-#{version}.dmg"
   name "MacSpec"
